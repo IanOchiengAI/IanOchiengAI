@@ -1,10 +1,8 @@
 ### Hi there 👋, I'm Ian
 
-I see the web as **digital real estate**, and I help leaders and visionaries claim their territory.
+**Founder, Creative Technologist & AI Systems Builder** based in Nairobi (`01°17′S, 36°49′E`).
 
-For **High-Performance Individuals & Emerging Enterprises**, I build "Digital Headquarters"—premium, sovereign platforms that act as a central hub for operations, reputation, and capital. I believe you shouldn't just *rent* your presence on LinkedIn; you should *own* your infrastructure.
-
-For **AI**, I view it as the defining technology of our time. It is "fire from the gods," and I am deeply invested in mastering it, learning to control, steer, and apply this power to build transformative solutions.
+I build **African digital infrastructure**, applied multi-agent workflows, and sovereign web platforms. Through **[Kasuku Studio](https://kasukustudio.com)**, I help East African businesses, NGOs, and leaders own their digital real estate — backed by real engineering, security gates, and AI-ready architecture.
 
 ---
 ### 🛠️ Technologies & Tools
@@ -17,17 +15,17 @@ For **AI**, I view it as the defining technology of our time. It is "fire from t
 </p>
 
 ---
-### 🔗 My Portfolio Spotlight
+### 🔗 Current Focus & Portfolio Spotlight
 
-This is what I'm working on right now. Each project is designed to solve a solid, real-world problem.
+A snapshot of what I'm building and shipping right now.
 
 | Project | What It Is | Status |
 | :--- | :--- | :--- |
-| **[Blackout Tracker](https://github.com/IanOchiengAI/blackout-tracker)** | A civic utility for Kenyan residents. Automatically parses KPLC planned outage PDFs and delivers instant alerts by zone via Telegram bot and PWA push — zero SMS cost. | 🚧 **In Progress** |
-| **[Kodi Ya Kweli](https://kodi-ya-kweli.vercel.app/)** | A civic tech tool for Kenyan renters. Programmatic SEO estate cost-of-living index + a legal toolkit that auto-generates deposit recovery demand letters citing Kenyan rental law. | ✅ **Shipped** |
-| **[Wibo](https://wibo-parts-hub.vercel.app)** | A business platform designed to streamline operations and enhance digital presence for local enterprises. | ✅ **Shipped** |
-| **[Zaidi Ya Misuli](https://zaidiyamisuli.org/)** | A community platform facilitating sustainable development and resource accessibility. | 🚀 **Live** |
-| **[Kasuku Studio](https://kasuku-studios.web.app/)** | A productised web agency building premium digital infrastructure for Kenyan businesses. Clients include agri-tech firms, professional portfolios, wellness brands, and accounting practices. | 🚀 **Live** |
+| **[Kasuku Studio](https://kasukustudio.com)** | Web architecture and digital infrastructure studio building production platforms for East African businesses, NGOs, and creators. | 🚀 **Active** |
+| **[Golden Hour](https://github.com/IanOchiengAI/golden-hour)** | Emergency blood request & dispatch copilot ranking safe, compatible blood units across 47 Kenyan facilities (Terumo BCT Africa Hackathon 2026). | ✅ **Shipped** |
+| **[Youth Educated](https://youth-educated-app.vercel.app)** | Offline-first AI mentorship PWA for Kenyan youth pairing Jabari (a Socratic Gemini AI mentor) with a Python mentor-matching engine. | 🚀 **Live** |
+| **[Harvest Farm Machinery](https://harvest-farm-machineries.vercel.app)** | Agri-machinery e-commerce platform built for nationwide Kenyan county delivery and WhatsApp commerce. | 🚀 **Live** |
+| **[Kodi Ya Kweli](https://kodi-ya-kweli.vercel.app/)** | Open-source civic tech toolkit for Kenyan renters — estate cost-of-living index + legal deposit recovery letter generator. | 🚀 **Live** |
 
 ---
 ### 📊 GitHub Stats
@@ -43,7 +41,8 @@ This is what I'm working on right now. Each project is designed to solve a solid
 ---
 ### 📬 Connect With Me
 
-* 📧 **Email:** [ianochiengai@gmail.com](mailto:ianochiengai@gmail.com) 
+* 🌐 **Portfolio:** [ian-ochieng.vercel.app](https://ian-ochieng.vercel.app)
+* 📧 **Email:** [ianochiengai@gmail.com](mailto:ianochiengai@gmail.com)
 * 💼 **LinkedIn:** [ian-ochiengai](https://www.linkedin.com/in/ian-ochiengai/)
 * ✍️ **Substack:** [ianochiengai.substack.com](https://ianochiengai.substack.com/)
 * 📺 **YouTube:** [@IanOchiengAI](https://www.youtube.com/@IanOchiengAI)
